@@ -63,3 +63,6 @@ console.log(firstElement);
 // Expected output: 1
 ```
 
+--------------------------
+<관련한 문제>
+- [카드 뭉치](https://github.com/sihyun10/Programmers/commit/895abbdf18d08acc99f6b19aef67da4ec325883b)
