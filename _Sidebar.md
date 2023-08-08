@@ -3,3 +3,4 @@
 * [reduce() 함수](https://github.com/sihyun10/Programmers/wiki/reduce()-%ED%95%A8%EC%88%98)
 * [배열 값 추가, 제거 (push(), pop(), unshift(), shift())](https://github.com/sihyun10/Programmers/wiki/%EB%B0%B0%EC%97%B4-%EA%B0%92-%EC%B6%94%EA%B0%80,-%EC%A0%9C%EA%B1%B0-(push(),-pop(),-unshift(),-shift()))
 * [배열합치기(concat, spread, push)](https://github.com/sihyun10/Programmers/wiki/%EB%B0%B0%EC%97%B4%ED%95%A9%EC%B9%98%EA%B8%B0(concat,-spread,-push))
+* [두 배열 같은지 비교 (every(), _.isEqual(), JSON.stringify())](https://github.com/sihyun10/Programmers/wiki/%EB%91%90-%EB%B0%B0%EC%97%B4-%EA%B0%99%EC%9D%80%EC%A7%80-%EB%B9%84%EA%B5%90-(every(),-_.isEqual(),-JSON.stringify()))
