@@ -7,3 +7,4 @@
 * [Map() 메서드 (새로운 배열 반환)](https://github.com/sihyun10/Programmers/wiki/Map()-%EB%A9%94%EC%84%9C%EB%93%9C-(%EC%83%88%EB%A1%9C%EC%9A%B4-%EB%B0%B0%EC%97%B4-%EB%B0%98%ED%99%98))
 
 ## 문제풀이
+* [[level 2] JadenCase 문자열 만들기](https://github.com/sihyun10/Programmers/wiki/%5Blevel-2%5D-JadenCase-%EB%AC%B8%EC%9E%90%EC%97%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0)
