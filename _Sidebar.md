@@ -1,4 +1,5 @@
 ## 문법 정리
+* [배열(1,2차원) 정렬 sort() (오름차순, 내림차순)](https://github.com/sihyun10/Programmers/wiki/%EB%B0%B0%EC%97%B4(1,2%EC%B0%A8%EC%9B%90)-%EC%A0%95%EB%A0%AC-sort()-(%EC%98%A4%EB%A6%84%EC%B0%A8%EC%88%9C,-%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C))
 * [for...in문, for...of문](https://github.com/sihyun10/Programmers/wiki/for...in%EB%AC%B8,-for...of%EB%AC%B8)
 * [reduce() 함수](https://github.com/sihyun10/Programmers/wiki/reduce()-%ED%95%A8%EC%88%98)
 * [배열 값 추가, 제거 (push(), pop(), unshift(), shift())](https://github.com/sihyun10/Programmers/wiki/%EB%B0%B0%EC%97%B4-%EA%B0%92-%EC%B6%94%EA%B0%80,-%EC%A0%9C%EA%B1%B0-(push(),-pop(),-unshift(),-shift()))
