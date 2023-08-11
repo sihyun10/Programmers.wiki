@@ -10,4 +10,5 @@
 * [배열 중복값 추출 (.indexOf(), .has())](https://github.com/sihyun10/Programmers/wiki/%EB%B0%B0%EC%97%B4-%EC%A4%91%EB%B3%B5%EA%B0%92-%EC%B6%94%EC%B6%9C-(.indexOf(),-.has()))
 
 ## 문제풀이
+* [[level 1] 실패율](https://github.com/sihyun10/Programmers/wiki/%5Blevel-1%5D-%EC%8B%A4%ED%8C%A8%EC%9C%A8)
 * [[level 2] JadenCase 문자열 만들기](https://github.com/sihyun10/Programmers/wiki/%5Blevel-2%5D-JadenCase-%EB%AC%B8%EC%9E%90%EC%97%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0)
