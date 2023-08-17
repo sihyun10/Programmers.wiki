@@ -11,6 +11,7 @@
 
 ## 문제풀이
 * [[unrated] 주사위 게임 3](https://github.com/sihyun10/Programmers/wiki/%5Bunrated%5D-%EC%A3%BC%EC%82%AC%EC%9C%84-%EA%B2%8C%EC%9E%84-3)
+* [[unrated] 명예의 전당 (1)](https://github.com/sihyun10/Programmers/wiki/%5Bunrated%5D-%EB%AA%85%EC%98%88%EC%9D%98-%EC%A0%84%EB%8B%B9-(1))
 * [[level 0] 연속된 수의 합](https://github.com/sihyun10/Programmers/wiki/%5Blevel-0%5D-%EC%97%B0%EC%86%8D%EB%90%9C-%EC%88%98%EC%9D%98-%ED%95%A9)
 * [[level 1] 실패율](https://github.com/sihyun10/Programmers/wiki/%5Blevel-1%5D-%EC%8B%A4%ED%8C%A8%EC%9C%A8)
 * [[level 2] JadenCase 문자열 만들기](https://github.com/sihyun10/Programmers/wiki/%5Blevel-2%5D-JadenCase-%EB%AC%B8%EC%9E%90%EC%97%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0)
