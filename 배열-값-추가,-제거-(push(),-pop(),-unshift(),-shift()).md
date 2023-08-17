@@ -66,3 +66,4 @@ console.log(firstElement);
 --------------------------
 <관련한 문제>
 - [카드 뭉치](https://github.com/sihyun10/Programmers/commit/895abbdf18d08acc99f6b19aef67da4ec325883b)
+- [명예의 전당 (1)](https://github.com/sihyun10/Programmers/commit/82b324d8ed94ccd89979a706ec57f6df4cd526b5)
