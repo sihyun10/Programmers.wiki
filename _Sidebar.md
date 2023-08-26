@@ -10,6 +10,7 @@
 * [배열 중복값 추출 (.indexOf(), .has())](https://github.com/sihyun10/Programmers/wiki/%EB%B0%B0%EC%97%B4-%EC%A4%91%EB%B3%B5%EA%B0%92-%EC%B6%94%EC%B6%9C-(.indexOf(),-.has()))
 
 ## 문제유형
+* [중복값 찾기, 배열 각 값들 빈도수 세기](https://github.com/sihyun10/Programmers/wiki/%EC%A4%91%EB%B3%B5%EA%B0%92-%EC%B0%BE%EA%B8%B0,-%EB%B0%B0%EC%97%B4-%EA%B0%81-%EA%B0%92%EB%93%A4-%EB%B9%88%EB%8F%84%EC%88%98-%EC%84%B8%EA%B8%B0)
 * [소수 판별식](https://github.com/sihyun10/Programmers/wiki/%EC%86%8C%EC%88%98-%ED%8C%90%EB%B3%84%EC%8B%9D)
 
 ## 문제풀이
