@@ -9,6 +9,9 @@
 * [배열에서 조건에 맞는 특정값 찾기 (find(), filter())](https://github.com/sihyun10/Programmers/wiki/%EB%B0%B0%EC%97%B4%EC%97%90%EC%84%9C-%EC%A1%B0%EA%B1%B4%EC%97%90-%EB%A7%9E%EB%8A%94-%ED%8A%B9%EC%A0%95%EA%B0%92-%EC%B0%BE%EA%B8%B0-(find(),-filter()))
 * [배열 중복값 추출 (.indexOf(), .has())](https://github.com/sihyun10/Programmers/wiki/%EB%B0%B0%EC%97%B4-%EC%A4%91%EB%B3%B5%EA%B0%92-%EC%B6%94%EC%B6%9C-(.indexOf(),-.has()))
 
+## 문제유형
+* [소수 판별식](https://github.com/sihyun10/Programmers/wiki/%EC%86%8C%EC%88%98-%ED%8C%90%EB%B3%84%EC%8B%9D)
+
 ## 문제풀이
 * [[unrated] 주사위 게임 3](https://github.com/sihyun10/Programmers/wiki/%5Bunrated%5D-%EC%A3%BC%EC%82%AC%EC%9C%84-%EA%B2%8C%EC%9E%84-3)
 * [[unrated] 명예의 전당 (1)](https://github.com/sihyun10/Programmers/wiki/%5Bunrated%5D-%EB%AA%85%EC%98%88%EC%9D%98-%EC%A0%84%EB%8B%B9-(1))
