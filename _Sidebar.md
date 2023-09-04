@@ -12,6 +12,7 @@
 ## 문제유형
 * [중복값 찾기, 배열 각 값들 빈도수 세기](https://github.com/sihyun10/Programmers/wiki/%EC%A4%91%EB%B3%B5%EA%B0%92-%EC%B0%BE%EA%B8%B0,-%EB%B0%B0%EC%97%B4-%EA%B0%81-%EA%B0%92%EB%93%A4-%EB%B9%88%EB%8F%84%EC%88%98-%EC%84%B8%EA%B8%B0)
 * [소수 판별식](https://github.com/sihyun10/Programmers/wiki/%EC%86%8C%EC%88%98-%ED%8C%90%EB%B3%84%EC%8B%9D)
+* [[LRU 알고리즘] (캐시 교체)](https://github.com/sihyun10/Programmers/wiki/%5BLRU-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%5D-(%EC%BA%90%EC%8B%9C-%EA%B5%90%EC%B2%B4))
 
 ## 문제풀이
 * [[unrated] 주사위 게임 3](https://github.com/sihyun10/Programmers/wiki/%5Bunrated%5D-%EC%A3%BC%EC%82%AC%EC%9C%84-%EA%B2%8C%EC%9E%84-3)
