@@ -95,3 +95,6 @@ let {
 } = 신체정보;
 ```
 ![image](https://github.com/sihyun10/Programmers/assets/92582664/aa2b00a1-d8ee-4a9e-8b14-df983cb26ec6)
+
+----------
+[참고 사이트] : https://poiemaweb.com/es6-destructuring
