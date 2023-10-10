@@ -126,5 +126,5 @@ const regExp = /^01([0|1|6|7|8|9]?)-?([0-9]{3,4})-?([0-9]{4})$/;
 
 <정규표현식을 활용한 문제>  
 - [[level 1] 신규 아이디 추천](https://github.com/sihyun10/Programmers/wiki/%5Blevel-1%5D-%EC%8B%A0%EA%B7%9C-%EC%95%84%EC%9D%B4%EB%94%94-%EC%B6%94%EC%B2%9C)
-- [unrated] 옹알이 (2)
-- [level 2] 파일명 정렬
+- [[unrated] 옹알이 (2)](https://github.com/sihyun10/Programmers/commit/1988572ccf83ade37bc4383de4f82665c9915504)
+- [[level 2] 파일명 정렬](https://github.com/sihyun10/Programmers/commit/7f8a8a0fdff721be0ef22d9bf3592da9c55c04cf)
