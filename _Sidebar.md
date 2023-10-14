@@ -5,7 +5,7 @@
 * [배열 값 추가, 제거 (push(), pop(), unshift(), shift())](https://github.com/sihyun10/Programmers/wiki/%EB%B0%B0%EC%97%B4-%EA%B0%92-%EC%B6%94%EA%B0%80,-%EC%A0%9C%EA%B1%B0-(push(),-pop(),-unshift(),-shift()))
 * [배열합치기(concat, spread, push)](https://github.com/sihyun10/Programmers/wiki/%EB%B0%B0%EC%97%B4%ED%95%A9%EC%B9%98%EA%B8%B0(concat,-spread,-push))
 * [두 배열 같은지 비교 (every(), _.isEqual(), JSON.stringify())](https://github.com/sihyun10/Programmers/wiki/%EB%91%90-%EB%B0%B0%EC%97%B4-%EA%B0%99%EC%9D%80%EC%A7%80-%EB%B9%84%EA%B5%90-(every(),-_.isEqual(),-JSON.stringify()))
-* [Map() 메서드 (새로운 배열 반환)](https://github.com/sihyun10/Programmers/wiki/Map()-%EB%A9%94%EC%84%9C%EB%93%9C-(%EC%83%88%EB%A1%9C%EC%9A%B4-%EB%B0%B0%EC%97%B4-%EB%B0%98%ED%99%98))
+* [Map() 메서드](https://github.com/sihyun10/Programmers/wiki/Map()-%EB%A9%94%EC%84%9C%EB%93%9C-(%EC%83%88%EB%A1%9C%EC%9A%B4-%EB%B0%B0%EC%97%B4-%EB%B0%98%ED%99%98))
 * [배열에서 조건에 맞는 특정값 찾기 (find(), filter())](https://github.com/sihyun10/Programmers/wiki/%EB%B0%B0%EC%97%B4%EC%97%90%EC%84%9C-%EC%A1%B0%EA%B1%B4%EC%97%90-%EB%A7%9E%EB%8A%94-%ED%8A%B9%EC%A0%95%EA%B0%92-%EC%B0%BE%EA%B8%B0-(find(),-filter()))
 * [배열 중복값 추출 (.indexOf(), .has())](https://github.com/sihyun10/Programmers/wiki/%EB%B0%B0%EC%97%B4-%EC%A4%91%EB%B3%B5%EA%B0%92-%EC%B6%94%EC%B6%9C-(.indexOf(),-.has()))
 * [구조분해할당](https://github.com/sihyun10/Programmers/wiki/%EA%B5%AC%EC%A1%B0%EB%B6%84%ED%95%B4%ED%95%A0%EB%8B%B9-(Destructuring))
