@@ -156,6 +156,97 @@ function solution(fees, records) {
     return sortedSmallCarNumbers.map(number => calculateParkingFee(totalParkingTime.get(number)));
 }
 ```
+
+<br>
+
+<내 풀이>  
+
+1) '주차중인 차량 정보'를 담을 수 있는 parkedCars 와 '차량별 주차시간'을 담을 수 있는 totalParkingTime 맵을 생성
+```js
+    const parkedCars = new Map(); // 주차중인 차량
+    const totalParkingTime = new Map(); // 차량별 주차시간
+```
+
+2) records 배열을 split 해서 '시각', '차량번호', '내역'을 구한다.  
+시각을 분으로 바꿔야하는데, 예를들어 12:29 시간을 분으로 바꾸면 12*60 + 29 를 해주면 된다.  
+따라서 현재 시간 currentTime 변수를 생성해 분으로 계산해준다.
+```js
+    for (const record of records) {
+        const [time, number, status] = record.split(' ');
+        const [hour, minute] = time.split(':');
+        const currentTime = (Number(hour) * 60) + Number(minute);
+```
+
+3) 위에서 split한 '내역' 부분에서 입차, 출차경우를 따져봐야한다.   
+차량이 입차한 경우(IN)에는 parkedCars 맵에 차량번호와 현재시간(입차)을 저장한다.  
+차량이 출차한 경우(OUT)에는 parkedCars 맵에서 입차한 시간을 가져온다. 그 다음 주차해둔 시간(입차~출차)을 계산해준다.  
+그 다음 이제 이 차량번호는 출차되었기에 parkedCars맵에서 삭제시킨다.  
+totalParkingTime 맵에 출차한 차량에 대한 주차시간을 저장시킨다.  
+
+```js
+        if (status === 'IN') {
+            parkedCars.set(number, currentTime); // 차량번호와 현재시간 저장
+        } else if (status === 'OUT') {
+            if (!totalParkingTime.has(number)) {
+                totalParkingTime.set(number, 0);
+            }
+
+            const parkedIn = parkedCars.get(number);
+            const parkedTime = currentTime - parkedIn; // 주차해둔 시간 (입차 ~ 출차)
+            parkedCars.delete(number);
+            totalParkingTime.set(number, totalParkingTime.get(number) + parkedTime);
+        }
+```
+
+4) 차량이 입차가 되었는데, 출차된 내역이 없을때는 23:59에 출차된것으로 간주한다고 하였습니다.  
+이 경우에 대비하여, 계산해주는 과정입니다.  
+출차된 내역이 없다는건 아직 parkedCars맵에 존재한다는 것! 따라서 parkedCars 맵에서 입차시간을 가져와 누적 주차시간을 계산해주어야한다.  
+누적 주차시간은 23:59 시간을 분으로 바꾼 1439분에서 입차시간을 빼주어 totalParkingTime 맵에 차량번호와 주차시간을 저장해준다.
+
+```js
+    // 차량이 입차된 후에 출차된 내역이 없을때 (=> 23:59에 출차된것으로 간주함)
+    for (const [number, parkedIn] of parkedCars) {
+        if (!totalParkingTime.has(number)) {
+            totalParkingTime.set(number, 0);
+        }
+        // 23:59를 분으로 바꾸면 1439분
+        const parkedTime = 1439 - parkedIn;
+        totalParkingTime.set(number, totalParkingTime.get(number) + parkedTime);
+    }
+```
+
+5) 차량번호가 작은 자동차 순서대로 결과를 반환하기 위해 오름차순정렬하는 함수를 정의해주고,  
+최종 누적 주차시간을 통해 주차요금을 계산해주는 함수를 정의해주었습니다.  
+
+```js
+    // 차량 번호가 작은 자동차부터 정렬
+    const sortedSmallCarNumbers = [...totalParkingTime.keys()].sort((a, b) => a - b);
+
+    // 주차요금 계산하는 함수
+    // fees[0] : 기본시간(분), fees[1] : 기본요금(원), fees[2] : 단위시간(분), fees[3] : 단위요금(원)
+    const calculateParkingFee = (totaltime) => {
+        if (totaltime <= fees[0]) {
+            return fees[1];
+        } else {
+            return fees[1] + (Math.ceil((totaltime - fees[0]) / fees[2]) * fees[3]);
+        }
+    }
+```
+<문제 요구사항>  
+누적 주차 시간이 기본 시간이하라면, 기본 요금을 청구합니다.   
+누적 주차 시간이 기본 시간을 초과하면, 기본 요금에 더해서, 초과한 시간에 대해서 단위 시간 마다 단위 요금을 청구합니다.  
+
+초과한 시간이 단위 시간으로 나누어 떨어지지 않으면, ```올림(Math.ceil)```합니다.   
+⌈a⌉ : a보다 작지 않은 최소의 정수를 의미합니다. 즉, 올림을 의미합니다.  
+
+<br>
+
+6) 최종적으로 각 차량 번호에 따라 정렬함수와 주차요금 계산함수를 이용해, 주차 요금을 계산해 주면 된다.
+```js
+    // 각 차량 번호에 따라 최종 주차 요금 계산
+    return sortedSmallCarNumbers.map(number => calculateParkingFee(totalParkingTime.get(number)));
+```
+
 -----------------------
 
 <다른분들의 풀이>  
