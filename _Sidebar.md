@@ -22,5 +22,6 @@
 * [[level 0] 연속된 수의 합](https://github.com/sihyun10/Programmers/wiki/%5Blevel-0%5D-%EC%97%B0%EC%86%8D%EB%90%9C-%EC%88%98%EC%9D%98-%ED%95%A9)
 * [[level 1] 실패율](https://github.com/sihyun10/Programmers/wiki/%5Blevel-1%5D-%EC%8B%A4%ED%8C%A8%EC%9C%A8)
 * [[level 1] 신규 아이디 추천](https://github.com/sihyun10/Programmers/wiki/%5Blevel-1%5D-%EC%8B%A0%EA%B7%9C-%EC%95%84%EC%9D%B4%EB%94%94-%EC%B6%94%EC%B2%9C)
+* [[level 2] 주차 요금 계산](https://github.com/sihyun10/Programmers/wiki/%5Blevel-2%5D-%EC%A3%BC%EC%B0%A8-%EC%9A%94%EA%B8%88-%EA%B3%84%EC%82%B0)
 * [[level 2] JadenCase 문자열 만들기](https://github.com/sihyun10/Programmers/wiki/%5Blevel-2%5D-JadenCase-%EB%AC%B8%EC%9E%90%EC%97%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 * [[level 3] 베스트앨범](https://github.com/sihyun10/Programmers/wiki/%5Blevel-3%5D-%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%95%A8%EB%B2%94)
