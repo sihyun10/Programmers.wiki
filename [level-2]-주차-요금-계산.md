@@ -247,6 +247,10 @@ totalParkingTime 맵에 출차한 차량에 대한 주차시간을 저장시킨�
     return sortedSmallCarNumbers.map(number => calculateParkingFee(totalParkingTime.get(number)));
 ```
 
+<br>
+
+[사용된 문법]  
+- [Map() 메서드](https://github.com/sihyun10/Programmers/wiki/Map()-%EB%A9%94%EC%84%9C%EB%93%9C-(%EC%83%88%EB%A1%9C%EC%9A%B4-%EB%B0%B0%EC%97%B4-%EB%B0%98%ED%99%98))
 -----------------------
 
 <다른분들의 풀이>  
