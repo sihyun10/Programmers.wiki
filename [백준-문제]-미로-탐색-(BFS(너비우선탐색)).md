@@ -112,7 +112,9 @@ def bfs():
 
 Q. BFS가 최단 거리를 보장하는 이유?   
 큐를 사용해, 가장 먼저 들어온 좌표부터 탐색 (`x, y = queue.popleft()`)  
-즉 더 적은 이동 횟수로 도착한 좌표부터 탐색되므로 최단 거리 위치가 보장이 되게 된다
+즉 더 적은 이동 횟수로 도착한 좌표부터 탐색되므로 최단 거리 위치가 보장이 되게 된다  
+
+<img src="https://github.com/user-attachments/assets/3c5aa0bc-dfdd-42ca-82a5-1fc9a5c9bba4" width="700" height="600"/>  
 
 ---
 
