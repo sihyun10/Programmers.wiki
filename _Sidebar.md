@@ -25,3 +25,6 @@
 * [[level 2] 주차 요금 계산](https://github.com/sihyun10/Programmers/wiki/%5Blevel-2%5D-%EC%A3%BC%EC%B0%A8-%EC%9A%94%EA%B8%88-%EA%B3%84%EC%82%B0)
 * [[level 2] JadenCase 문자열 만들기](https://github.com/sihyun10/Programmers/wiki/%5Blevel-2%5D-JadenCase-%EB%AC%B8%EC%9E%90%EC%97%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 * [[level 3] 베스트앨범](https://github.com/sihyun10/Programmers/wiki/%5Blevel-3%5D-%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%95%A8%EB%B2%94)
+
+## 백준 문제 풀이 (Python) 
+* [미로 탐색 - BFS](https://github.com/sihyun10/Programmers/wiki/%5B%EB%B0%B1%EC%A4%80-%EB%AC%B8%EC%A0%9C%5D-%EB%AF%B8%EB%A1%9C-%ED%83%90%EC%83%89-(BFS))
