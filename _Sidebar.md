@@ -27,4 +27,4 @@
 * [[level 3] 베스트앨범](https://github.com/sihyun10/Programmers/wiki/%5Blevel-3%5D-%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%95%A8%EB%B2%94)
 
 ## 백준 문제 풀이 (Python) 
-* [미로 탐색 (BFS‐너비우선탐색)](https://github.com/sihyun10/Programmers/wiki/%5B%EB%B0%B1%EC%A4%80-%EB%AC%B8%EC%A0%9C%5D-%EB%AF%B8%EB%A1%9C-%ED%83%90%EC%83%89-(BFS))
+* [미로 탐색 (BFS(너비우선탐색))](https://github.com/sihyun10/Programmers/wiki/%5B%EB%B0%B1%EC%A4%80-%EB%AC%B8%EC%A0%9C%5D-%EB%AF%B8%EB%A1%9C-%ED%83%90%EC%83%89-(BFS))
